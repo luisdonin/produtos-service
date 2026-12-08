@@ -1,0 +1,5 @@
+[
+  {"id": 1, "nome": "Teclado Mecanico", "descricao": "Teclado mecanico RGB switches brown", "preco": 350.00, "estoque": 10},
+  {"id": 2, "nome": "Mouse Gamer", "descricao": "Mouse 16000 DPI", "preco": 180.00, "estoque": 15},
+  {"id": 3, "nome": "Monitor 27pol", "descricao": "Monitor IPS 144Hz", "preco": 1500.00, "estoque": 5}
+]
